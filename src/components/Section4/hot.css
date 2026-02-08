@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family:Montserrat;
+}
+/* Hot Menu Section Start  */
+
+.hot-main{
+  padding: 100px 0px ;
+  background-size:cover ;
+  background-image:url(./src/assets/background1.jpg);
+}
+.innerhot{
+  background-color: white;
+  width: 45%;
+  margin: auto; 
+  padding: 60px 20px;
+  border-radius: 20px;
+  text-align: center;
+  color: rgb(87, 87, 87);
+}
+.innerhot h2{
+  border-bottom: 2px solid #18A753;
+  margin: auto;
+  font-size:18px ;
+  font-weight: 600;
+  width: fit-content;
+}
+.innerhot h1{
+  font-size:20px ;
+  padding: 20px 0px 30px 0px ;
+  font-weight: 600;
+}
+.innerhot button{
+  background-color: #18A753;
+  color: white;
+  padding: 13px 26px;
+  border: 0px;
+  font-size: 16px;
+  margin-top: 65px;
+}
+.innerhot button:hover{
+  cursor: pointer;
+}
+.Orderbtn{
+  color: white;
+  text-decoration: none;
+}
+
+@media (max-width: 1024px) {
+  .innerhot{
+    width: 55%;
+  }
+}
+
+@media (max-width: 426px) {
+  .hot-main{
+    padding: 68px 0px;
+  }
+  .innerhot{
+    width: 75%;
+  }
+  .innerhot button{
+    font-size: 14px;
+    margin-top: 38px;
+  }
+}
+
+@media (max-width: 426px) {
+  .innerhot{
+    padding: 47px 20px;
+  }
+  .innerhot h2{
+    font-size: 16px;
+  }
+  .innerhot h1 {
+    font-size: 17px;
+  }
+}
+
+
+@media (max-width: 321px) {
+  .hot-main{
+    padding: 45px 0px;
+  }
+  .innerhot button {
+    font-size: 12px;
+    margin-top: 30px;
+    padding: 11px 19px;
+  }
+  .innerhot {
+    padding: 50px 20px;
+  }
+  .innerhot h1 {
+    padding: 20px 0px 21px 0px;
+  }
+  .innerhot h2{
+    font-size: 16px;
+  }
+  .innerhot p{
+    font-size: 13px;
+  }
+}

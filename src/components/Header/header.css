@@ -1,0 +1,151 @@
+.nav{
+    background-color: white;
+    box-shadow: 0px 0px 15px rgba(166, 166, 166, 0.267);
+    display: flex;
+    padding: 22px 35px;
+    position: sticky;
+    top: 0px;
+    z-index: 2;
+}
+.logo{
+    width: 18%;
+    display: flex;
+    align-items: center;
+    color:#18A753;
+}
+.logo h1{
+    font-size: 25px;
+}
+.logo a{
+    color:#18A753;
+    text-decoration: none;
+}
+.menu{
+    width: 34%;
+}
+.menu ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding-top:10px ;
+    font-size: 16px;
+    font-weight: 400;
+}
+.menu ul li a{
+    color: black;
+    text-decoration: none;
+}
+.menu li:hover{
+    cursor: pointer;
+    color: #18A753;
+    transition: 0.4s;
+}
+.menu a:hover{
+    color: #18A753;
+    transition: 0.4s;
+}
+.icon{
+    width: 45%;
+    text-align: end;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 20px;
+}
+.icon i{
+    font-size: 25px;
+}
+.icon i sup{
+    background-color: #18A753;
+    padding: 3px 8px; 
+    border-radius: 50%;
+    font-weight: 400;
+    color: white;
+    font-size: 15px;
+}
+.menuBar{
+  display: none;
+}
+
+@media (max-width: 1024px) {
+    .logo{
+        width: 21%;
+    }
+    .menu{
+        width: 40%;
+    }
+    .icon{
+        width: 35%;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu {
+        position: absolute;
+        top: 80px;
+        right: 10px;
+        width: fit-content;
+        background: white;
+        display: none;
+        padding: 20px 30px 20px 50px;
+        box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+    }
+    .menu.active {
+        display: block;
+    }
+    .menu ul {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        justify-content: start;
+    }
+    .menu ul li:hover{
+        border-bottom: 2px solid #18A753;
+    }
+    .nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .menuBar{
+        display: block;
+    }
+    .menuBar i{
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 426px) {
+    .icon {
+        display: none;
+    }
+    .logo{
+        margin-bottom: 5px;
+    }
+    .icon i{
+        font-size: 18px;
+    }
+    .icon i sup{
+        padding: 2px 6px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 376px) {
+    .logo{
+        width: 40%;
+        margin-bottom: 5px !important;
+    }
+}
+
+@media (max-width: 321px) {
+    .icon {
+        display: none;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+}

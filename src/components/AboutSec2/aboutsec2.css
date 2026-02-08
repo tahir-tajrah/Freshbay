@@ -1,0 +1,64 @@
+.aboutsecMain{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 35px;
+}
+.aboutsecMain h1{
+    font-size: 46px;
+    letter-spacing: 7px;
+    font-weight: 300;
+}
+.aboutsecMain h2{
+    font-size: 35px;
+    font-weight: 500;
+    font-family: alex brush;
+    color: #777777;
+}
+.aboutsecMain hr{
+    width: 3%;
+    background-color: #C5B358;
+    height: 3px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.whoweareGrid{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    padding-top: 40px;
+}
+.whoweareGrid img{
+    width: 100%;
+}
+.whoweareGrid h1{
+    text-transform: uppercase;
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding-top: 26px;
+    padding-bottom: 18px;
+}
+.whoweareGrid p{
+    color: rgb(136, 136, 136);
+    font-size: 15px;
+    line-height: 25px;
+}
+
+
+@media (max-width: 768px) {
+    .whoweareGrid{
+        flex-direction: column;
+    } 
+}
+
+
+@media (max-width: 426px) {
+    .aboutsecMain h1 {
+        font-size: 23px;
+    }
+    .aboutsecMain h2 {
+        font-size: 20px;
+    }
+}

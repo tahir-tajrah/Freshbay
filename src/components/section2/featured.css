@@ -1,0 +1,109 @@
+.featured{
+  display: flex;
+  align-items: center;
+  padding: 100px 35px;
+  background-color: #F5F5F5;
+  font-size: 14px;
+}
+.product{
+  width: 35%;
+  height: 20px;
+}
+.side-border{
+  border-left: 3px solid #18A753;
+  padding:4px 0px 4px 5px ;
+  padding-left: 5px;
+  display: flex;
+  align-items: center;
+}
+.button{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 65%;
+}
+.button button{
+  background-color: #18A753;
+  color: white;
+  padding: 15px 30px;
+  border: 0px;
+  font-size: 14px;
+}
+.line{
+    border-bottom: 2px solid #18A753;
+}
+
+@media (max-width: 1024px) {
+  .featured{  
+    display: flex;
+    justify-content: space-between;
+    padding: 78px 35px;
+  }
+  .product {
+    width: 20%;
+  }
+  .button{
+    width: 75%;
+  }
+  .button button{
+    font-size: 12px;
+    padding: 13px 23px;
+  }
+}
+
+@media (max-width: 768px) {
+  .product {
+    width: 30%;
+  }
+  .button{
+    display: flex;
+    justify-content: end;
+    gap: 30px;
+  }
+  .button i{
+    font-size: 24px;
+  }
+  .button p{
+    display: none;
+  }
+}
+
+@media (max-width: 426px) {
+  .featured{
+    padding: 40px 35px;
+  }
+  .button i {
+    font-size: 18px;
+  }
+  .button button {
+    display: none;
+  }
+  .side-border{
+    font-size: 12px;
+  }
+  .product {
+    width: 65%;
+  }
+  .button {
+    width: 35%;
+  }
+}
+
+
+@media (max-width: 376px) {
+  .product {
+    width: 60%;
+  }
+  .side-border {
+    font-size: 12px;
+  }
+  .button button {
+    display: none;
+  }
+}
+
+@media (max-width: 321px) {
+    .button {
+        width: 25px;
+    }
+}

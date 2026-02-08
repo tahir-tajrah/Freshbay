@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Acme&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Open Sans;
+}
+.sec1{
+  display: flex;
+  justify-content: space-between;
+  height: auto;
+  padding: 50px 35px;
+}
+.sec1Left{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.sec1Left p{
+  color: rgb(51, 51, 51);
+  padding-top: 30px;
+  padding-bottom: 35px;
+  font-size: 20px;
+}
+.sec1Left h1{
+  font-size: 40px;
+  color: rgb(119, 119, 119);
+  font-weight: 400;
+}
+.sec1Left button{
+  margin-top: 50px;
+  width: fit-content;
+  background-color: #18A753;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+
+}
+.sec1Right{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.sec1Right img{
+  margin-top: 30px;
+  height: 350px;
+}
+
+
+@media (max-width: 1024px) {
+  .sec1Right img{
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sec1{
+    flex-direction: column;
+  }
+  .sec1Right{
+    display: flex;
+    align-items: center;
+  }
+  .sec1Right img{
+    width: 500px;
+  }
+}
+
+@media (max-width: 426px) {
+  .sec1Left p{
+    padding-top: 0px;
+  }
+  .sec1Right img{
+    width: 250px;
+    height: 200px;
+    margin-top: 50px;
+  }
+}
+
+
+
+@media (max-width: 376px) {
+  .sec1Left h1 {
+    font-size: 33px;
+  }
+  .sec1Left button {
+    margin-top: 43px;
+  }
+}
+
+@media (max-width: 321px) {
+  .sec1Left p {
+    font-size: 17px;
+  }
+  .sec1Left h1 {
+   font-size: 29px;
+  }
+}

@@ -1,0 +1,59 @@
+.blog{
+  color: rgb(70, 70, 70) ;
+}
+.blogMain{
+    padding: 90px 35px;
+}
+.blogMain h2{
+  border-left:3px solid #18A753 ;
+  padding:4px 0px 4px 5px ;
+  font-size: 20px;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+.blog img{ 
+  width: 430px;
+  height: 250px;
+}
+.blog h3{
+  padding-top:25px;
+  font-weight: 600  ;
+}
+.nasir{
+  padding: 20px 0px 30px 0px;
+  display: flex;
+  gap: 50px;
+}
+.left-right{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+@media (max-width: 768px) {
+  .left-right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 426px) {
+  .blogMain{
+    padding: 60px 35px;
+  }
+  .blog img{
+    width: 100%;
+  }
+}
+
+@media (max-width: 321px) {
+  .blog img{
+    object-fit: cover;
+  }
+  .nasir p{
+    font-size: 13px;
+  }
+}
